@@ -1,0 +1,121 @@
+/* ============================================
+   SERVICES SECTION STYLES
+   ============================================ */
+
+.services {
+    padding: var(--spacing-4xl) 0;
+    background-color: var(--bg-primary);
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: var(--spacing-2xl);
+}
+
+.service-card {
+    padding: var(--spacing-2xl);
+    border-radius: var(--radius-xl);
+    color: var(--white);
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-lg);
+    transition: all var(--transition-base);
+    box-shadow: var(--shadow-md);
+    position: relative;
+    overflow: hidden;
+}
+
+.service-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: -50px;
+    width: 200px;
+    height: 200px;
+    opacity: 0.1;
+    border-radius: 50%;
+}
+
+.service-card h3 {
+    font-size: var(--text-xl);
+    margin-bottom: var(--spacing-sm);
+    position: relative;
+    z-index: 1;
+}
+
+.service-card p {
+    color: rgba(255, 255, 255, 0.9);
+    line-height: var(--line-height-relaxed);
+    position: relative;
+    z-index: 1;
+    flex-grow: 1;
+}
+
+.service-icon {
+    font-size: var(--text-3xl);
+    position: relative;
+    z-index: 1;
+}
+
+.service-link {
+    color: rgba(255, 255, 255, 0.8);
+    font-weight: var(--font-weight-semibold);
+    position: relative;
+    z-index: 1;
+    width: fit-content;
+    transition: all var(--transition-fast);
+}
+
+.service-link:hover {
+    color: var(--white);
+    transform: translateX(4px);
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-xl);
+}
+
+
+/* Color Variants */
+
+.service-blue {
+    background: linear-gradient(135deg, var(--primary-blue) 0%, #1e40af 100%);
+}
+
+.service-orange {
+    background: linear-gradient(135deg, var(--primary-orange) 0%, #ea580c 100%);
+}
+
+.service-pink {
+    background: linear-gradient(135deg, var(--primary-pink) 0%, #be185d 100%);
+}
+
+.service-teal {
+    background: linear-gradient(135deg, var(--primary-teal) 0%, #0e7490 100%);
+}
+
+.service-indigo {
+    background: linear-gradient(135deg, var(--primary-indigo) 0%, #3730a3 100%);
+}
+
+.service-green {
+    background: linear-gradient(135deg, var(--primary-green) 0%, #15803d 100%);
+}
+
+
+/* Responsive */
+
+@media (max-width: 768px) {
+    .services {
+        padding: var(--spacing-3xl) 0;
+    }
+    .services-grid {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-lg);
+    }
+    .service-card {
+        padding: var(--spacing-lg);
+    }
+}

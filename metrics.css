@@ -1,0 +1,68 @@
+/* ============================================
+   METRICS SECTION STYLES
+   ============================================ */
+
+.metrics {
+    padding: var(--spacing-4xl) 0;
+    background-color: var(--bg-secondary);
+}
+
+.metrics-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: var(--spacing-2xl);
+}
+
+.metric-card {
+    background-color: var(--white);
+    padding: var(--spacing-2xl);
+    border-radius: var(--radius-xl);
+    text-align: center;
+    box-shadow: var(--shadow-md);
+    transition: all var(--transition-base);
+    border: 2px solid transparent;
+}
+
+.metric-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-xl);
+    border-color: var(--primary-blue);
+}
+
+.metric-number {
+    display: block;
+    font-size: var(--text-4xl);
+    font-weight: var(--font-weight-bold);
+    color: var(--primary-blue);
+    margin-bottom: var(--spacing-md);
+}
+
+.metric-title {
+    font-size: var(--text-xl);
+    font-weight: var(--font-weight-bold);
+    margin-bottom: var(--spacing-md);
+    color: var(--text-primary);
+}
+
+.metric-desc {
+    font-size: var(--text-sm);
+    color: var(--text-secondary);
+}
+
+
+/* Responsive */
+
+@media (max-width: 768px) {
+    .metrics {
+        padding: var(--spacing-3xl) 0;
+    }
+    .metrics-grid {
+        gap: var(--spacing-lg);
+    }
+    .metric-card {
+        padding: var(--spacing-lg);
+    }
+    .metric-number {
+        font-size: var(--text-3xl);
+    }
+}
